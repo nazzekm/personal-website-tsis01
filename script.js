@@ -15,6 +15,15 @@ const copy = {
 
 const langButtons = [...document.querySelectorAll("[data-lang]")];
 
+function renderTextWithLineBreaks(element, value) {
+  const parts = value.split(/<br\s*\/?\s*>/i);
+  element.replaceChildren();
+  parts.forEach((part, index) => {
+    element.append(document.createTextNode(part));
+    if (index < parts.length - 1) element.append(document.createElement("br"));
+  });
+}
+
 function setLanguage(language) {
   const content = copy[language] || copy.ru;
   document.documentElement.lang = language;
@@ -26,7 +35,7 @@ function setLanguage(language) {
   document.querySelector('meta[name="description"]').content = content.description;
   document.querySelectorAll("[data-i18n]").forEach((element) => {
     const key = element.dataset.i18n;
-    if (content[key]) element.innerHTML = content[key];
+    if (content[key]) renderTextWithLineBreaks(element, content[key]);
   });
   document.querySelectorAll("[data-alt]").forEach((element) => {
     const key = element.dataset.alt;
@@ -43,10 +52,10 @@ function setLanguage(language) {
     const year = document.createElement("span");
     year.textContent = term.year;
     header.append(title, year);
-    const courses = document.createElement("div");
+    const courses = document.createElement("ul");
     courses.className = "semester-courses";
     term.subjects.forEach((subject) => {
-      const chip = document.createElement("span");
+      const chip = document.createElement("li");
       chip.textContent = subject;
       courses.append(chip);
     });
