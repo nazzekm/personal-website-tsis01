@@ -1,0 +1,9 @@
+Software Engineering — TSIS #01
+
+Public HTTPS URL: PENDING INFINITYFREE DEPLOYMENT
+Final commit identifier: PENDING PUSH
+Launch date: PENDING
+Test credentials: Not applicable; the website has no login.
+Known limitations: Local prototype only. Peer testing, student translation review, hosted HTTPS checks, launch screenshots, and final reflection remain pending.
+
+Do not add passwords for GitHub, hosting, email, or private accounts.

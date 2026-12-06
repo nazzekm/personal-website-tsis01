@@ -1,0 +1,11 @@
+TSIS #01 — Website source files
+
+Open this folder in VS Code. The website code is included here as three editable files:
+
+- index.html — page structure and content sections
+- styles.css — visual design and responsive layout
+- script.js — Kazakh/Russian/English language switching, localized course cards by semester, and mobile menu
+
+Images are in assets/. Supporting assignment documents are in docs/.
+GitHub repository: https://github.com/nazzekm/personal-website-tsis01
+The current local files have not been pushed to GitHub yet.
