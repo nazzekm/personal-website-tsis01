@@ -1,26 +1,32 @@
 # Nazerke Moldakhan — personal portfolio
 
-Course project for Software Engineering TSIS #01. This responsive one-page portfolio is available in Kazakh, Russian, and English.
+Course project: Software Engineering TSIS #01. This responsive, single-page portfolio presents the student's studies, projects, and interests in Kazakh, Russian, and English.
 
 ## Live site
 
-https://nazerke-portfolio.gt.tc/
+[https://nazerke-portfolio.gt.tc/](https://nazerke-portfolio.gt.tc/)
 
 ## Run locally
 
-Open index.html in a browser, or serve this folder with a static HTTP server. No build step or package installation is required.
+Open index.html in a browser, or serve the repository root with a static HTTP server. No build step or runtime package dependencies are required.
 
-## Files
+## Repository files
 
-- index.html — page structure and content
-- styles.css — responsive design
-- script.js — language switching, coursework cards, and mobile navigation
-- assets/ — two photographs supplied by Nazerke
+- index.html — semantic page structure and metadata
+- styles.css — responsive layout, visual design, and reduced-motion support
+- script.js — language switching, localized semester course cards, and mobile navigation
+- assets/ — two student-provided photographs, re-saved without embedded metadata
+- AGENTS.md — project scope, contribution rules, and acceptance criteria
+- docs/design.md — sitemap, mobile and desktop wireframes, Mermaid diagrams, and architecture
 
 ## Scope and privacy
 
-The site is static and has no accounts, forms, analytics, or backend. The student ID, phone number, address, grades, and private documents are not published. Nazerke approved the supplied photos for this site.
+Static portfolio with no accounts, forms, analytics, or backend. The public page omits the student ID, phone number, address, grades, and private documents. GitHub is the only contact/professional link. The student confirms that the supplied photographs are permitted for use on this site.
 
-## Review status
+## License
 
-The site is hosted on InfinityFree. A peer found the mobile layout clear and easy to navigate, and reported slower loading from a laptop. Desktop loading and complete hosted checks are still being reviewed.
+No reuse license is granted for this repository. All rights remain with their respective rights holders. The photographs are not licensed for reuse. Public visibility does not grant permission to copy, modify, or redistribute this material.
+
+## Deployment and verification
+
+The static site is hosted on InfinityFree with HTTPS. Manual local and peer review results, plus known hosted limitations, are recorded in the student's private submission report. Do not claim a check passed unless it was actually run and recorded. Never commit account passwords or private assignment evidence.
